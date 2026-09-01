@@ -1,5 +1,3 @@
-Gemini said
-Done! Here is the README for the shoe task (Task-04), perfectly matched to the format of your other tasks.
 
 Image-to-Image Translation with cGAN (pix2pix)
 This project translates 2D shoe sketches into stylized color images using a conditional GAN framework and TensorFlow.
